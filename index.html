@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>LinkedIN</title>
+    <STYLE>
+        *{
+            margin: 0;
+            padding: 0;
+            scrollbar-width: none;
+            overflow: none;
+        }
+        .container{
+            width: 100dvw;
+            min-height: 100dvh;
+            background-color: rgb(244, 242, 238);
+            flex-direction: column;
+        }
+        .top{
+            width: 100dvw;
+            height: 8dvh;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: fixed;
+        }
+        .neethu{
+
+        }
+        .bar{
+            width: 75%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+        }
+        .part1{
+            width: 35%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+        }
+
+        .part2{
+            width: 45%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+        }
+        .part3{
+            width: 20%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+        }
+        .left{
+            width: 25%;
+            background-color: rgb(244, 242, 238);
+            height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            padding: 50px; 
+        }
+        .g1{
+            width: 70%;
+            height: 35%;
+            background-color: white;
+            margin-bottom: 1px; 
+             border-radius: 40px;
+        } 
+        .h1{
+            width: 100%;
+            height: 25%;
+            background-color: rgba(165, 42, 42, 0.327);
+            border-radius: 40px 40px 0px 0px
+        }
+        .pic{
+            width: 180px;
+            height: 180px;
+            border-radius:100px;
+            background-color: darkgoldenrod;
+            margin-top: -40px;
+            margin-left: 30px;
+            border: 2px solid white;
+        }
+        .me{
+            width: 180px;
+            height: 180px;
+            border-radius:100px;
+        }
+        .text{
+            color:black;
+            padding:30px;
+            margin-top: -30px;
+            margin-left: 1px;
+        }
+        .l1{
+            margin-top: 10px;
+        }
+        .g2{
+            width: 70%;
+            height: 12%;
+            background-color: white;
+            margin: 1px;
+             border-radius: 40px;
+        }
+        .a1{
+            width: 100%;
+            height: 50%; 
+              border-radius: 40px;
+              justify-content: space-between;
+              color: black;
+              display: flex;
+              align-items: center;
+              font-size: 20px;
+        }
+        .b{
+            padding: 30px;
+            color: black;
+        }
+        .g3{
+             width: 70%;
+            height: 10%;
+            background-color: white;
+            margin: 1px;
+             border-radius: 40px;
+        }
+        .k1{
+            width: 100%;
+            height: 50%;
+             border-radius: 40px;
+              justify-content: space-between;
+              color: white;
+              display: flex;
+              align-items: center;
+              font-size: 20px;
+           
+        }
+        .g4{
+             width: 70%;
+            height: 20%;
+            background-color: white;
+            margin: 1px;
+             border-radius: 40px;
+        }
+        .c{
+          border-radius: 40px;
+          width: 100%;
+          height: 25%;
+          background-color: white; 
+          flex-direction: row;
+          font-size: 30px;
+          display: flex;
+        }
+        .middle{
+            width: 50%;
+            background-color: rgb(244, 242, 238);
+            min-height: 100dvh;
+            overflow: scroll;
+        }
+        .right{
+            width: 30%;
+         background-color: rgb(244, 242, 238);
+            height: 100dvh;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            align-items:start;
+        }
+        .f1{
+            width: 80%;
+            height: 82%;
+            background-color: white;
+             border-radius: 30px;
+             margin: 10px;     
+           }
+        .d{
+            color: black;
+            background-color: white;
+            width: 100%;
+            height: 5%;
+            font-size: 25px;
+            align-items: center;
+            display: flex;
+        }
+        .g{
+            padding: 30px;
+            color:black;
+        }
+        .tex1{
+            color: white;
+            font-size: 30px;
+            padding: 10px;
+            margin-top: 5px;
+            margin-left: 1px;
+            background-color: burlywood;
+        } 
+        .n{
+            width: 100%;
+            height: 8%;
+            background-color: white;
+            font-size: 25px;
+            margin: 3px;
+            justify-content:space-between;
+            display: flex;
+            align-items: center;
+            border-radius: 30px;
+        }
+        .f2{
+            width: 80%;
+            height: 10%;
+            background-color: white;
+             border-radius: 30px;
+             display: flex;
+        }
+        .t{
+            width: 20%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+        }
+        .t1{
+            width: 80%;
+            background-color: white;
+            height: 100%;
+            color: rgb(169, 169, 169);
+            font-size: 22px;
+            border-radius: 30px;
+            align-items: center;
+            display: flex;
+        }
+        .hello{
+            width: 100%;
+            height: 10%;
+            background-color: white;
+            margin-top: 8px;
+            font-size: 20px;
+            align-items: center;
+            flex-direction: column;
+        }
+        .hello:hover{
+            background-color: darkgrey;
+            cursor: pointer;
+        }
+        .o{
+            padding: 35px;
+        }
+        .p{
+             color: black;
+            background-color: white;
+            width: 100%;
+            height: 10%;
+            font-size: 25px;
+            align-items: center;
+            display: flex;
+        }
+        .body{
+            display: flex;
+             position: fixed;
+            height: 100dvh;
+            margin-top: 8dvh;
+            overflow: scroll;
+        }
+        .photo{
+            height: 85%;
+           margin: 10px;
+           display: flex;   
+        }
+        .icon{
+            height: 95%;
+            width: 20%;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            font-size: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon1{
+            height: 95%;
+            width: 50%;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            font-size: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+        .search{
+            height: 80%;
+            background-color: white;
+            width: 60%;
+            margin: 10px;
+            border-radius: 35px;
+            align-items: center;
+            display: flex;
+            border: 1px solid black;
+            flex-direction: row;
+            justify-content: start;
+            font-size: 40px;
+            gap: 10px;
+        }
+        .serach-bar{
+            width: 500px;
+            font-size: 80px;
+            border: none;
+        }
+        .s{
+            flex-direction: row;
+            padding: 30px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            font-size: 25px;
+        }
+        .t2{
+            width: 80px;
+            height: 80px;
+            background-color: burlywood;
+            align-items: center;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            font-size: 30px;
+        } 
+        .post1{
+            width: 98%;
+            height: 20dvh;
+            background-color: white;
+           margin-top: 50px;
+            border-radius: 20px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .post2{
+            width: 98%;
+            min-height: 60dvh;
+            background-color: white;
+           margin-top: 30px;
+            border-radius: 20px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+        }
+        .clg{
+            width: 100%;
+            height: 10dvh;
+            border-radius: 20px;
+            display: flex;
+        }
+        .nidhi{
+            padding: 20px;
+        }
+         .sri{
+            width: 100%;
+        } 
+        .u1{
+            width: 20%;
+            height: 100%;
+            background-color: black;
+        }
+        .z{
+            width: 100%;
+            height: 100%;
+        }
+        .u2{
+            width:65%;
+            background-color: white;
+            height: 100%;
+            font-size: 20px;
+        } 
+        .u3{
+            width: 15%;
+            height: 100%;
+            background-color: white;
+            display: flex;
+            flex-direction: row;
+            font-size: 30px;
+            justify-content: space-between;
+        }
+        .full{
+            width: 100%;
+            height: 20%;
+            background-color: rgb(8, 7, 7);
+        }
+        .like{
+            width: 30%;
+            height: 60%;
+            background-color: blue;
+        }
+        .pp{
+            min-height: 60%;
+            width: 100%;    
+        }
+        .sara{
+            width: 100%;
+            height: 50%;
+            background-color: white;
+            margin: 2px;
+            display: flex;
+            flex-direction: row;
+            gap:10px;
+            align-items: center;
+        }
+        .picture{
+            width: 100px;
+            height: 100px;
+            background-color: aliceblue;
+            margin: 3px;
+            border-radius: 50px;
+        }
+        .pl{
+            width: 100px;
+            height: 100px; 
+            border-radius: 50px;
+        }
+        .navi{
+            width: 85%;
+            height: 85%;
+            background-color: rgb(252, 250, 250);
+            border-radius: 30px;
+           align-items: center;
+           display: flex;
+           border: 2px solid black;
+           color: rgb(11, 11, 11);
+           font-size: 30px;
+           cursor: pointer;
+        }
+        .navi:hover{
+            background-color: rgba(169, 169, 169, 0.675);
+            cursor: pointer;
+        }
+        .boss1{
+            width: 30%;
+            height: 50%;
+            background-color: rgba(246, 246, 249, 0.404);
+            gap: 20px;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+        }
+        .boss1 i{
+            color: green;
+        }
+        .boss2{
+            width: 30%;
+            height: 50%;
+            background-color: rgba(246, 246, 249, 0.404);
+            gap: 20px;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+        }
+        .boss2 i{
+            color: skyblue;
+        }
+        .boss3{
+            width: 30%;
+            height: 50%;
+            background-color: rgba(246, 246, 249, 0.404);
+            gap: 20px;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+        }
+        .boss3 i{
+            color: brown;
+        }
+        .boss1:hover{
+            background-color: rgba(169, 169, 169, 0.678);
+            cursor: pointer;
+        }
+        .boss2:hover{
+            background-color: rgba(169, 169, 169, 0.678);
+            cursor: pointer;
+        }
+         .boss3:hover{
+            background-color: rgba(169, 169, 169, 0.678);
+            cursor: pointer;
+        }
+    </STYLE>
+</head>
+<body>
+    <div class="container">
+        <div class="top">
+            <div class="bar">
+                <div class="part1">
+                    <div class="photo">
+                    <img src="pic.png" class="photo">
+                    </div>
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    <form>
+                        <input type="search" placeholder="Search here"class="search-bar">
+                    </form>
+                    </div>
+                </div>
+                <div class="part2">
+                    <div class="icon">
+                        <i class="fa-solid fa-house-chimney"></i>
+                        <h6>Home</h6>
+                    </div>
+                     <div class="icon">
+                        <i class="fa-solid fa-user-group"></i>
+                        <h6>My Networks</h6>
+                     </div>
+                      <div class="icon">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <h6>Jobs</h6>
+                      </div>
+                       <div class="icon">
+                         <i class="fa-solid fa-comment-dots"></i>
+                         <h6>Messages</h6>
+                       </div>
+                        <div class="icon">
+                             <i class="fa-solid fa-bell"></i>
+                             <h6>Notifications</h6>
+                        </div>
+                         <div class="icon">
+                             <i class="fa-solid fa-circle-user"></i>
+                             <h6>Me</h6>
+                         </div>
+                </div>
+                <div class="part3">
+                    <div class="icon1">
+                    <i class="fa-solid fa-table-cells"></i>
+                    <h6>For Bussiness</h6>
+                    </div>
+                    <div class="icon1">
+                        <i class="fa-solid fa-square"></i>
+                        <h6>Try Premium for 0</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="body">
+        <div class="left">
+            <div class="g1">
+                <div class="h1"></div>
+                <div class="pic">
+                    <img src="me.png" class="me">
+                </div>
+                <div class="text">
+                    <h1 class="l1">Rishika Pulijala</h1>
+                    <p class="l1">Student at Sreenidhi Institute of Science and Technology</p>
+                    <p class="l1">Hyderabad, Telangana</p>
+                </div>
+            </div>
+            <div class="g2">
+                <div class="a1">
+                    <p class="b">Profile viewers</p>
+                    <p class="b">1</p>
+                </div>
+                <div class="a1">
+                    <p class="b">View all analytics</p>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="k1">
+                     <p class="b">Access exclusive tools & insights</p>
+                </div>
+                <div class="k1">
+                    <h3 class="b">Try Premium for 0</h3>
+                </div>
+            </div>
+            <div class="g4">
+                <div class="c">
+                    <div class="s">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <h6>Saved Items</h6>
+                    </div>
+                </div>
+                 <div class="c">
+                    <div class="s">
+                    <i class="fa-solid fa-users"></i>
+                    <h6>Groups</h6>
+                    </div>
+                 </div>
+                 <div class="c">
+                    <div class="s">
+                    <i class="fa-solid fa-newspaper"></i>
+                    <h6>Newsletters</h6>
+                    </div>
+                 </div>
+                  <div class="c">
+                    <div class="s">
+                    <i class="fa-solid fa-calendar-week"></i>
+                    <h6>Events</h6>
+                    </div>
+                  </div>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="post1">
+                <div class="sara">
+                    <div class="picture">
+                        <img src="me.png" class="pl">
+                    </div>
+                    <div class="navi">Start a Post</div>
+                </div>
+                <div class="sara">
+                    <div class="boss1">
+                        <i class="fa-solid fa-circle-play" class="alpha"></i>
+                        <h3>Video</h3>
+                    </div>
+                     <div class="boss2">
+                        <i class="fa-solid fa-image"></i>
+                        <h3>Photo</h3>
+                     </div>
+                      <div class="boss3">
+                        <i class="fa-solid fa-newspaper" class="gama"></i>
+                        <h3>Article</h3>
+                      </div>
+                </div>
+            </div>
+            <div class="post2">
+                <div class="clg">
+                    <div class="u1">
+                        <img src="clg.png" class="z">
+                    </div>
+                    <div class="u2">
+                        <div class="b">
+                        <h3>Sreenidhi Institute of Science and Technology</h3>
+                        <h5>25,879 followers</h5>
+                        <h5>23h . Edited . </h5>
+                        </div>
+                    </div>
+                        <div class="u3">
+                            <i class="fa-solid fa-ellipsis"></i>
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                </div>
+                <div class="nidhi">
+                    <p>Confluence--HR Leaders 2025</p>
+                    <p>Future of AI Across Industry Streams in India and its Impact on the Economy</p>
+                    <p>The high-impact forum positions SNIST as as bridge academia and a industry thought leadership by providing the participants with direct exposure to future-ready skills, mentorship opportunities, and eveolving careers.</p>
+                </div>
+                <div class="pp">
+                <img src="post.png" class="sri">
+                <div class="full"></div>
+                </div>
+            </div>
+             <div class="post2">
+                <div class="clg">
+                    <div class="u1">
+                        <img src="image.png" class="z">
+                    </div>
+                    <div class="u2">
+                        <div class="b">
+                        <h3>Sreenidhi Institute of Science and Technology</h3>
+                        <h5>25,879 followers</h5>
+                        <h5>23h . Edited . </h5>
+                        </div>
+                    </div>
+                        <div class="u3">
+                            <i class="fa-solid fa-ellipsis"></i>
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                </div>
+                <div class="nidhi">
+                    <p>Confluence--HR Leaders 2025</p>
+                    <p>Future of AI Across Industry Streams in India and its Impact on the Economy</p>
+                    <p>The high-impact forum positions SNIST as as bridge academia and a industry thought leadership by providing the participants with direct exposure to future-ready skills, mentorship opportunities, and eveolving careers.</p>
+                </div>
+                <div class="pp">
+                <img src="post.png" class="sri">
+                <div class="full"></div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="f1">
+                <div class="n">
+                    <h1 class="b">LinkedIn News</h1>
+                </div>
+                <div class="d">
+                    <h3 class="g">Top stories</h3>
+                </div>
+                <div class="hello">
+                    <div class="o">
+                    <h3>Reliance teams up with Meta, Google</h3>
+                    <p>18h ago.12,409 readers</p>
+                    </div>
+                </div>
+                <div class="hello">
+                    <div class="o">
+                        <h3>Ai talent crunch widens</h3>
+                        <p>17hago.959 readers</p>
+                    </div>
+                </div>
+                <div class="hello">
+                    <div class="o">
+                        <h3>India's GDP growth surgers</h3>
+                        <p>17hago.735 readers</p>
+                    </div>
+                </div>
+                <div class="hello">
+                    <div class="o">
+                        <h3>PE firms bet on Saas startups</h3>
+                        <p>17hago.417 readers</p>
+                    </div>
+                </div>
+                 <div class="hello">
+                    <div class="o">
+                        <h3>Shoppers face a credit squeeze</h3>
+                        <p>17hago.364 readers</p>
+                    </div>
+                 </div>
+                 <div class="d">
+                     <h3 class="g">Show Results</h3>
+                 </div>
+                 <div class="p">
+                    <h3 class="g">Today's Puzzle</h3>
+                 </div>
+               
+            </div>
+            <div class="f2">
+                <div class="t">
+                    <div class="t2">TIP</div>
+                </div>
+                <div class="t1">
+                    <h2 class="j">Try LinkedIn on the Windows App</h2>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    
+</body>
+</html>
